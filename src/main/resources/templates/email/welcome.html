@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome</title>
+</head>
+<body style="font-family:Arial,sans-serif;background:#f4f4f4;padding:20px;">
+<div style="max-width:600px;margin:auto;background:white;border-radius:8px;padding:32px;">
+    <h1 style="color:#2563eb;">Welcome to <span th:text="${appName}">IWP</span>!</h1>
+    <p>Hello <strong th:text="${fullName}">User</strong>,</p>
+    <p>Your account has been successfully created. You can now start building intelligent workflows.</p>
+    <a href="#" style="display:inline-block;background:#2563eb;color:white;padding:12px 24px;border-radius:6px;text-decoration:none;margin-top:16px;">Get Started</a>
+    <p style="margin-top:32px;font-size:12px;color:#888;">If you didn't create this account, please ignore this email.</p>
+</div>
+</body>
+</html>

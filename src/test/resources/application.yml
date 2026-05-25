@@ -1,0 +1,36 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+  mail:
+    host: localhost
+    port: 3025
+    username: test
+    password: test
+    properties:
+      mail:
+        smtp:
+          auth: false
+          starttls:
+            enable: false
+app:
+  security:
+    jwt:
+      secret: dGVzdC1zZWNyZXQtZm9yLXRlc3RpbmctcHVycG9zZXMtb25seS10ZXN0LW9ubHk=
+      access-token-expiration-minutes: 15
+      refresh-token-expiration-days: 7
+    allowed-origins: http://localhost:3000
+  mail:
+    enabled: false
+    from: no-reply@test.local
+    password-reset-base-url: http://localhost:5173/reset-password?token=
+  ai:
+    github-models:
+      url: http://localhost:9999
+      model-id: test-model
+      token: test-token
+      timeout-seconds: 1
+    copilot:
+      model: test-model
+      timeout-seconds: 1

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Workflow Execution</title>
+</head>
+<body style="font-family:Arial,sans-serif;background:#f4f4f4;padding:20px;">
+<div style="max-width:600px;margin:auto;background:white;border-radius:8px;padding:32px;">
+    <h1 style="color:#2563eb;">Workflow Execution Update</h1>
+    <p>Hello <strong th:text="${fullName}">User</strong>,</p>
+    <p>Your workflow <strong th:text="${workflowName}">Workflow</strong> has completed with status:
+        <span th:text="${status}" th:style="${status == 'SUCCESS'} ? 'color:green;font-weight:bold' : 'color:red;font-weight:bold'">SUCCESS</span>
+    </p>
+    <p style="margin-top:32px;font-size:12px;color:#888;">Intelligent Workflow Platform</p>
+</div>
+</body>
+</html>
